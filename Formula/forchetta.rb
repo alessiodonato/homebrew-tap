@@ -1,8 +1,8 @@
 class Forchetta < Formula
   desc "Draw teams of Claude Code agents that work in one folder without collisions"
   homepage "https://forchetta.dev/"
-  url "https://github.com/alessiodonato/forchetta/releases/download/v0.13.6/forchetta-0.13.6.tar.gz"
-  sha256 "f154fa715b2003ae31633b6e64ac771803f2c47327650d1194d4d04754e5aadc"
+  url "https://github.com/alessiodonato/forchetta/releases/download/v0.13.7/forchetta-0.13.7.tar.gz"
+  sha256 "eb065bf4cfbe370ce4ea133eb51c2adbbf3dde50b5e850846a901616361d8ea6"
   license "Apache-2.0"
 
   depends_on :macos
